@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas semánticas HTML5</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+       
+        header {
+            background-color: lightblue;
+            height: 150px;
+            padding: 20px;
+        }
+
+        
+        nav {
+            background-color: red;
+            text-align: center; 
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav li {
+            display: inline-block;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: yellow;
+        }
+
+        nav a:hover {
+            color: blue;
+            font-weight: bold;
+        }
+
+        
+        main {
+            background-color: pink;
+            height: 400px;
+        }
+
+       
+      
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Distrubuciones Perez</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li>>Quiénes somos</a></li>
+            <li>>Tienda</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="novedades">
+            <article>
+                <h2>Nuevos taladros</h2>
+                <p>Han llegado unos estupendos taladros más potentes y económicos.</p>
+            </article>
+            <article>
+                <h2>Rebajas en mobiliario</h2>
+                <p>Este mes obtenga un 20% de descuento con su carnet de socio.</p>
+            </article>
+        </section>
+
+        <aside>
+            <p>Visite nuestra nueva tienda en Herencia.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; Copyright Distribuciones</p>
+    </footer>
+
+</body>
+</html>
